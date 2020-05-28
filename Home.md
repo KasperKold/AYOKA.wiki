@@ -1,9 +1,9 @@
 # Manual
 
-1. Launch app
-2. A notification text on required permissions appears  - click OK.
-3. Allow permissions for accessing location, sending sms and  to make phone calls.
-4. Wait for the app to locate you (You are located when the enabled blue button has the text ACTIVATE).
+### 1. Launch app
+### 2. A notification text on required permissions appears  - click OK.
+### 3. Allow permissions for accessing location, sending sms and  to make phone calls.
+### 4. Wait for the app to locate you (You are located when the enabled blue button has the text ACTIVATE).
 
 ![](https://lh4.googleusercontent.com/GHzVihFr-sZUkiJ5LZtcRTc-vFn9ds52PUM-dQfIwoPXWEyw8k-jzgTKh-GXJKOP-xcEAKNtg1UA6Ix0MK8oskXY4OXlRtybX2b_gDbH)
 
