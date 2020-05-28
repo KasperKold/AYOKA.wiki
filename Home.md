@@ -24,7 +24,7 @@ Select the Settings page tab.
 ### 6. 
 Add contacts by pressing the plus icon in the upper right corner.
 
-![](https://lh6.googleusercontent.com/cnlNDLn4YsxbL1aNo_vOnmQcetg4iuHgXZVCjNgXJvf1M-WEOFvWqu451rlhnfviPYITcJQW1o3T2MUUw8Rbzr2GRfZkGEcttx1qxJX8)![](https://lh4.googleusercontent.com/jHQRTuerGcqYAZflQvcG_jl9Wb-_0GEgX6psLy7BBATdpWsmnXKR3etsZZAC4y912oioDm8L9TSW9G-m3VAAYPAoVIKU8bNuWOgZ3kkE)
+![](https://lh6.googleusercontent.com/cnlNDLn4YsxbL1aNo_vOnmQcetg4iuHgXZVCjNgXJvf1M-WEOFvWqu451rlhnfviPYITcJQW1o3T2MUUw8Rbzr2GRfZkGEcttx1qxJX8)   ![](https://lh4.googleusercontent.com/jHQRTuerGcqYAZflQvcG_jl9Wb-_0GEgX6psLy7BBATdpWsmnXKR3etsZZAC4y912oioDm8L9TSW9G-m3VAAYPAoVIKU8bNuWOgZ3kkE)
 		
 
 
@@ -46,7 +46,7 @@ You will now see the remaining time to next check on the blue button which is al
 ### 13. 
 If an Inactivity is detected - an alarm dialogue starts and the app will ask you if you are OK. If you are ok press OK- the session continues.
 
-![](https://lh5.googleusercontent.com/Y-wc2Nrf_B5i-UScu85rh-Mi21RBmZWNzp-Vojpf82fqeLF0MzuhB78iM5ma9tvpoqVRJJ4w8atBKjvzsrT3YJ5A7ZbBfnY31MvzXYQf)![](https://lh4.googleusercontent.com/T4Dbde5sfvafHxhc9nEKoQfmGalUwnVraRbmD9Q206yCPy7FNnpXbVRxwc0GMwVpNwFwG3qieEbNOgImvp6WVK1GA0tGv5ba62cQO66v)
+![](https://lh5.googleusercontent.com/Y-wc2Nrf_B5i-UScu85rh-Mi21RBmZWNzp-Vojpf82fqeLF0MzuhB78iM5ma9tvpoqVRJJ4w8atBKjvzsrT3YJ5A7ZbBfnY31MvzXYQf)   ![](https://lh4.googleusercontent.com/T4Dbde5sfvafHxhc9nEKoQfmGalUwnVraRbmD9Q206yCPy7FNnpXbVRxwc0GMwVpNwFwG3qieEbNOgImvp6WVK1GA0tGv5ba62cQO66v)
 
 ### 14. 
 If no interaction is perceived from the user, the system stops the current session, sends an sms with the edited text and the last known location to the numbers in your contact list.
